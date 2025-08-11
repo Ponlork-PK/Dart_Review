@@ -1,4 +1,4 @@
-// import 'type_opera_expr.dart';
+import 'type_opera_expr.dart';
 // import 'control_flow.dart';
 // import 'class_objects.dart';
 // import 'functions.dart';
@@ -6,20 +6,19 @@
 // import 'asyn.dart';
 // import 'abstract_class.dart';
 
-// const String version = '0.0.1';
 
 void main() {
   
 
   //    Type, Operation amd Expression
-  // TypeOperaExpr(numOfEmpFemale: 20, numOfEmpMale: 30).arithmetic();
-  // TypeOperaExpr(numOfEmpFemale: 12, numOfEmpMale: 4).logical();
-  // TypeOperaExpr().manipulateString('John', 'Doe');
-  // TypeOperaExpr typeOperaExpr = TypeOperaExpr(numOfEmpFemale: 20, numOfEmpMale: 30);
-  // print(typeOperaExpr.numOfEmpFemale);
-  // print(TypeOperaExpr(numOfEmpFemale: 19).numOfEmpFemale);
-  // TypeOperaExpr().manipulateString('John', 'Doe');
-  // TypeOperaExpr(numOfEmpFemale: 10, numOfEmpMale: 8).condExpr();
+  TypeOperaExpr(numOfEmpFemale: 20, numOfEmpMale: 30).arithmetic();
+  TypeOperaExpr(numOfEmpFemale: 12, numOfEmpMale: 4).logical();
+  TypeOperaExpr().manipulateString('John', 'Doe');
+  TypeOperaExpr typeOperaExpr = TypeOperaExpr(numOfEmpFemale: 20, numOfEmpMale: 30);
+  print(typeOperaExpr.numOfEmpFemale);
+  print(TypeOperaExpr(numOfEmpFemale: 19).numOfEmpFemale);
+  TypeOperaExpr().manipulateString('John', 'Doe');
+  TypeOperaExpr(numOfEmpFemale: 10, numOfEmpMale: 8).condExpr();
 
 
   //     Controll Flow
@@ -30,7 +29,7 @@ void main() {
 
 
   //     Class & Object
-  // ClassObjects classObjects = ClassObjects(empName: 'Alex', empAge: 30, empPosition: 'Developer', empSalary: 2000);
+  // ClassObjects classObjects = ClassObjects(empName: 'Alex', empAge: 30, empPosition: 'Developer', empSalary: 500);
   // print('Employee Name: ${classObjects.empName}');
   // print('Employee Age: ${classObjects.empAge}');
   // print('Employee Position: ${classObjects.empPosition}');
